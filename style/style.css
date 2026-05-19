@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.nav{
+max-width: 1440px;
+width: 100%;
+padding:  0 auto;
+margin: 0 auto;
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+.list{
+    
+    display: flex;
+align-items:center;
+gap: 80px;
+
+}
+
+.link{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+color: #242424;
+    position: relative;
+}
+
+.link:hover::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: #242424;
+    left: 0;
+}
+
+.header{
+    border: 1px solid #242424;
+}
+
+:root {
+  --font-family: "Share Tech Mono", sans-serif;
+}
+
+.content{
+    
+    height: 666px;
+    background: url(../img/where\ the\ sky\ begins.png)center center / cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.content__title{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 80px;
+color: #242424;
+margin-bottom: 40px;
+padding-top: 410px;
+}
+
+.content__button{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: #242424;
+border: 2px solid #242424;
+padding-left: 106px;
+padding-right: 105px;
+padding-top: 16px;
+padding-bottom: 17px;
+margin-bottom: 66px;
+
+}
+
+.mountain{
+    max-width: 1100px;
+    height: 387px;
+    margin: 80px auto;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 20px;
+}
+
+.span1{
+    /* position: relative;
+    top: 20px; */
+  
+    width: 168px;
+    height: 2px;
+    background: #242424;
+  }
+
+  .title__wrapper {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+.mountain__text {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+color: #242424;
+white-space: pre-wrap;
+}
+
+.mountain__desc {
+    position: relative;
+    
+}
+
+.mountain__title {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 40px;
+color: #242424;
+}
+
+.castle {
+    max-width: 1100px;
+    height: 375px;
+    margin: 80px auto;
+    display: flex;
+    margin-bottom: 140px;
+    gap: 20px;
+}
+
+
+.castle__title {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 40px;
+color: #242424;
+}
+
+.castle__text {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+color: #242424;
+white-space: pre-wrap;
+max-width: 545px;
+width: 100%;
+
+}
+
+.title__wrapper1 {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.content1__button {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+color: #242424;
+border: 2px solid #242424;
+padding-left: 106px;
+padding-right: 105px;
+padding-top: 16px;
+padding-bottom: 17px;
+margin-right: auto;
+margin-top: 20px;
+}
+
+.content1 {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.footer {
+    
+    width: 100%;
+    height: 172px;
+    padding:  0 auto;
+margin: 0 auto;
+display: flex;
+align-items: center;
+justify-content: space-around;
+border: 1px solid #242424;
+}
+
+
+.footer__text {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+color: #242424;
+
+}
+
+.footer__title {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 90%;
+color: #242424;
+}
+
+.footer__items {
+    max-width: 268px;
+    width: 100%;
+}
+
+.footer__title {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 90%;
+color: #242424;
+margin-bottom: 20px;
+}
+
+.footer__list_link {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 90%;
+color: #242424;
+}
+
+
+.footer__heading {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 90%;
+color: #242424;
+margin-bottom:20px;
+}
+
+
+.footer__list {
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 90%;
+color: #242424;
+ display: flex;
+flex-direction: column;
+gap: 20px; 
+
+}
+
+
+.logo {
+    margin-right: 40px;
+    
+}
+
+
+.links {
+    color: #242424;
+}
+
+
+

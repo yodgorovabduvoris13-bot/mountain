@@ -1,0 +1,283 @@
+@media (max-width: 1400px) {
+    .mountain,
+    .castle {
+        max-width: 960px;
+    }
+
+    .content__title {
+        font-size: 64px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .nav {
+        padding: 0 40px;
+    }
+
+    .list {
+        gap: 50px;
+    }
+
+    .mountain,
+    .castle {
+        max-width: 800px;
+        height: auto;
+    }
+
+    .mountain__left img,
+    .castle__right img {
+        max-width: 380px;
+        width: 100%;
+    }
+
+    .content__title {
+        font-size: 56px;
+    }
+}
+
+@media (max-width: 992px) {
+    .nav {
+        padding: 0 24px;
+    }
+
+    .list {
+        gap: 30px;
+    }
+
+    .link {
+        font-size: 18px;
+    }
+
+    .mountain {
+        flex-direction: column;
+        height: auto;
+        margin: 40px auto;
+        padding: 0 24px;
+        text-align: center;
+    }
+
+    .title__wrapper {
+        justify-content: center;
+    }
+
+    .mountain__left img {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .castle {
+        flex-direction: column;
+        height: auto;
+        margin: 40px auto;
+        padding: 0 24px;
+        text-align: center;
+    }
+
+    .title__wrapper1 {
+        justify-content: center;
+    }
+
+    .castle__right img {
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .castle__text {
+        max-width: 100%;
+    }
+
+    .content__title {
+        font-size: 48px;
+        padding-top: 300px;
+    }
+
+    .content {
+        height: 550px;
+    }
+
+    .footer {
+        flex-wrap: wrap;
+        height: auto;
+        gap: 32px;
+        padding: 32px 24px;
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        padding: 12px 16px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .list {
+        gap: 20px;
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .link {
+        font-size: 16px;
+    }
+
+    .content {
+        height: 480px;
+    }
+
+    .content__title {
+        font-size: 36px;
+        padding-top: 220px;
+        text-align: center;
+    }
+
+    .content__button {
+        font-size: 18px;
+        padding: 12px 60px;
+    }
+
+    .mountain__title,
+    .castle__title {
+        font-size: 30px;
+    }
+
+    .mountain__text,
+    .castle__text {
+        font-size: 16px;
+    }
+
+    .span1 {
+        width: 100px;
+    }
+
+    .content1__button {
+        font-size: 18px;
+        padding: 12px 60px;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 24px 16px;
+    }
+
+    .footer__items {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .nav {
+        padding: 10px 12px;
+    }
+
+    .content {
+        height: 420px;
+    }
+
+    .content__title {
+        font-size: 28px;
+        padding-top: 180px;
+        margin-bottom: 24px;
+    }
+
+    .content__button {
+        font-size: 16px;
+        padding: 10px 40px;
+    }
+
+    .mountain,
+    .castle {
+        padding: 0 12px;
+        margin: 24px auto;
+    }
+
+    .mountain__title,
+    .castle__title {
+        font-size: 26px;
+    }
+
+    .mountain__text,
+    .castle__text {
+        font-size: 14px;
+    }
+
+    .span1 {
+        width: 70px;
+    }
+
+    .content1__button {
+        font-size: 16px;
+        padding: 10px 40px;
+    }
+
+    .footer {
+        padding: 20px 12px;
+        gap: 20px;
+    }
+
+    .footer__title,
+    .footer__heading {
+        font-size: 18px;
+    }
+
+    .footer__text,
+    .footer__list {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 390px) {
+    .content {
+        height: 360px;
+    }
+
+    .content__title {
+        font-size: 22px;
+        padding-top: 150px;
+    }
+
+    .content__button {
+        font-size: 14px;
+        padding: 8px 30px;
+    }
+
+    .list {
+        gap: 12px;
+    }
+
+    .link {
+        font-size: 14px;
+    }
+
+    .mountain__title,
+    .castle__title {
+        font-size: 22px;
+    }
+
+    .mountain__text,
+    .castle__text {
+        font-size: 13px;
+    }
+
+    .span1 {
+        width: 50px;
+    }
+
+    .content1__button {
+        font-size: 14px;
+        padding: 8px 30px;
+    }
+
+    .footer__title,
+    .footer__heading {
+        font-size: 16px;
+    }
+
+    .footer__text,
+    .footer__list {
+        font-size: 13px;
+    }
+}
